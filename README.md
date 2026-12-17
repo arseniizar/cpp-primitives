@@ -1,4 +1,4 @@
-# cpp_primitives
+# cpp-primitives
 
 Small C++20 header-only implementations of standard library and concurrency primitives, written to practice memory ownership, object lifetimes, and multithreading.
 
