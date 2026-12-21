@@ -49,3 +49,4 @@ function(mini_add_test name)
 endfunction()
 
 mini_add_test(unique_ptr)
+mini_add_test(shared_ptr)

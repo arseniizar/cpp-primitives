@@ -5,7 +5,7 @@ Small C++20 header-only implementations of standard library and concurrency prim
 ## Status
 
 - [x] `mini::UniquePtr<T>` and `mini::makeUnique` (`include/mini/unique_ptr.hpp`)
-- [ ] `mini::SharedPtr<T>`
+- [x] `mini::SharedPtr<T>` and `mini::makeShared` (`include/mini/shared_ptr.hpp`)
 - [ ] `mini::Vector<T>`
 - [ ] `mini::Optional<T>`
 - [ ] `mini::ThreadPool`
